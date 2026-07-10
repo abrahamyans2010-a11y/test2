@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Հացատուն - Թարմ և Ավանդական</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo">Ապարանի <span>Լավաշ</span></a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#about" class="nav-link">Մեր մասին</a></li>
+                    <li><a href="#values" class="nav-link">Առավելությունները</a></li>
+                    <li><a href="#products" class="nav-link">Տեսականի</a></li>
+                    <li><a href="#gallery" class="nav-link">Պատկերասրահ</a></li>
+                    <li><a href="#contacts" class="nav-link">Կապ</a></li>
+                </ul>
+            </nav>
+            <button id="cart-open-btn" class="cart-btn">
+                Զամբյուղ (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container" data-aos="fade-up">
+                <div class="hero-content">
+                    <h1>Ավանդական հայկական լավաշ և թարմ թխվածքներ</h1>
+                    <p>Պատրաստված սիրով, բնական մթերքներով և դարավոր ավանդույթներով՝ անմիջապես Ձեր սեղանին։</p>
+                    <a href="#products" class="btn">Դիտել Տեսականին</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about-img" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600&auto=format&fit=crop"
+                        alt="Թարմ հաց">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h2>Մեր Մասին</h2>
+                    <p>Մեր հացատունը հիմնադրվել է ավանդական արժեքները պահպանելու նպատակով։ Մենք օգտագործում ենք միայն
+                        բարձրորակ ալյուր և մաքուր ջուր, իսկ մեր վարպետները թխում են յուրաքանչյուր հաց հատուկ
+                        ջերմությամբ։</p>
+                    <p>Մեր լավաշը պահպանում է իր թարմությունն ու համային որակները երկար ժամանակ՝ շնորհիվ ավանդական թոնրի
+                        թխման տեխնոլոգիայի։</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="values" class="values">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Ինչու՞ ընտրել մեզ</h2>
+                <div class="values-grid">
+                    <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="value-icon">🌾</div>
+                        <h3>100% Բնական</h3>
+                        <p>Ոչ մի արհեստական հավելում կամ պահպանանյութ։ Միայն բնական մթերքներ։</p>
+                    </div>
+                    <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="value-icon">🔥</div>
+                        <h3>Ավանդական Թոնիր</h3>
+                        <p>Թխվում է իսկական թոնրում, ինչը հաղորդում է անկրկնելի համ ու հոտ։</p>
+                    </div>
+                    <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="value-icon">🌱</div>
+                        <h3>Առանց Հավելումների</h3>
+                        <p>Ոչ մի արհեստական գունանյութ, կոնսերվանտ կամ համային հավելում: Միայն մաքուր մթերք։</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Մեր Տեսականին</h2>
+                <div class="products-grid">
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="data:image/jpeg;base64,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"
+                            alt="Լավաշ">
+                        <div class="product-info">
+                            <h3>Լավաշ</h3>
+                            <p class="price">550 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="1" data-name="Լավաշ"
+                                data-price="250">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://api.syrovarnya.com/sites/default/files/styles/image_992x992/public/catalog/100006985.jpg?itok=l4dpK_GB"
+                            alt="Լոշիկ">
+                        <div class="product-info">
+                            <h3>Տեղական Հաց</h3>
+                            <p class="price">200 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="2" data-name="Լոշիկ"
+                                data-price="150">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://www.sas.am/upload/iblock/052/297716.jpg"
+                            alt="Ծաղիկ հաց">
+                        <div class="product-info">
+                            <h3>Ծաղիկ հաց</h3>
+                            <p class="price">250 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="3" data-name="Կլոր հաց"
+                                data-price="200">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMlSJwNrtyc1mU4eLwgncZHUh7PW5qR44BspoefTp9-w&s=10"
+                            alt="Մատնաքաշ">
+                        <div class="product-info">
+                            <h3>Մատնաքաշ</h3>
+                            <p class="price">250 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="4" data-name="Մատնաքաշ"
+                                data-price="250">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://gatapandok.am/wp-content/uploads/2025/12/armenian-gata.jpg"
+                            alt="գաթա">
+                        <div class="product-info">
+                            <h3>գաթա</h3>
+                            <p class="price">300 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="5" data-name="Կլոր բլիթ"
+                                data-price="300">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJjQjMvcJvEXnCDySGvRT_vD52k5wI2sQA6c6UDlPrgw&s=10"
+                            alt="Հոթ-դոգ">
+                        <div class="product-info">
+                            <h3>Հոթ-դոգ</h3>
+                            <p class="price">200 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="6" data-name="Երկար բլիթ"
+                                data-price="300">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYsTeBjKmYuDvBpM6-rzvUUgYzZb_U85S9DvhtC4Gp6shIWGfpjVQZ_rnX&s=10"
+                            alt="խաչապուրի">
+                        <div class="product-info">
+                            <h3>խաչապուրի</h3>
+                            <p class="price">100 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="7" data-name="Կլոր խաչապուրի"
+                                data-price="600">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1521390188846-e2a3a97453a0?q=80&w=500"
+                            alt="Սենդվիչ">
+                        <div class="product-info">
+                            <h3>Սենդվիչ</h3>
+                            <p class="price">400 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="8" data-name="Նավակ խաչապուրի"
+                                data-price="900">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500"
+                            alt="">
+                        <div class="product-info">
+                            <h3>Պրեմիում Բուրգեր</h3>
+                            <p class="price">500 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="9" data-name="Սամսա"
+                                data-price="400">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=400&auto=format&fit=crop"
+                            alt="Պիցցա կտորով">
+                        <div class="product-info">
+                            <h3>Պիցցա կտորով</h3>
+                            <p class="price">450 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="10" data-name="Պիցցա կտորով"
+                                data-price="450">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?q=80&w=400&auto=format&fit=crop"
+                            alt="Պիցցա">
+                        <div class="product-info">
+                            <h3>Պիցցա (Ամբողջական)</h3>
+                            <p class="price">3,000 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="11" data-name="Պիցցա (Ամբողջական)"
+                                data-price="3000">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=500"
+                            alt="">
+                        <div class="product-info">
+                            <h3>Կոկա-Կոլա</h3>
+                            <p class="price">350 ֏</p>
+                            <button class="btn add-to-cart-btn" data-id="12" data-name="Գաթա"
+                                data-price="1200">Ավելացնել</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Պատկերասրահ</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="zoom-in"><img
+                            src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=400&auto=format&fit=crop"
+                            alt="Gallery 1"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100"><img
+                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=400&auto=format&fit=crop"
+                            alt="Gallery 2"></div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200"><img
+                            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=400&auto=format&fit=crop"
+                            alt="Gallery 3"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Կապ Մեզ Հետ</h2>
+                <div class="contacts-wrapper" data-aos="fade-up">
+                    <div class="contact-info-block">
+                        <h3>Հասցե և Հեռախոս</h3>
+                        <p>📍  Հատիսի փողոց, շենք 60, քաղաք Աբովյան: <br>📍  Հունան Ավետիսյան 46/5։</p>
+                        <p>📞 +374 98-40-50-95</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-panel" class="cart-panel">
+        <div class="cart-panel-header">
+            <h2>Զամբյուղ</h2>
+            <button id="cart-close-btn" class="cart-close-btn">×</button>
+        </div>
+
+        <div id="step-phone" class="step">
+            <div class="step-content" style="padding: 20px; text-align: center;">
+                <p style="margin-bottom: 15px; color: #5C4033; font-weight: 500;">Շարունակելու համար խնդրում ենք
+                    մուտքագրել հեռախոսահամարը</p>
+                <input type="tel" id="user-phone" placeholder="+374 XX XXX XXX" required
+                    style="width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 8px; border: 1px solid #EFE5D8; background: #fff; text-align: center; font-size: 1rem;">
+                <button id="next-step-btn" class="btn" style="width: 100%;">Շարունակել</button>
+            </div>
+        </div>
+
+        <div id="step-order" class="step" style="display: none; flex-direction: column; flex-grow: 1;">
+            <div id="cart-items" class="cart-items-container">
+                <p class="cart-empty-text">Զամբյուղը դատարկ է</p>
+            </div>
+
+            <div class="cart-panel-footer">
+                <div class="user-details" style="margin-bottom: 15px;">
+                    <label style="display:block; margin-bottom: 5px; font-weight:500; color:#5C4033;">Անուն *</label>
+                    <input type="text" id="user-name" placeholder="Ձեր անունը"
+                        style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-family: inherit; margin-bottom: 12px;">
+                    
+                    <label style="display:block; margin-bottom: 5px; font-weight:500; color:#5C4033;">Վճարման եղանակ *</label>
+                    <select id="payment-method" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-family: inherit; margin-bottom: 10px;">
+                        <option value="cash">💵 Կանխիկ</option>
+                        <option value="online">💳 Քարտով / Idram (Առցանց)</option>
+                    </select>
+                </div>
+
+                <div class="cart-total"
+                    style="display: flex; justify-content: space-between; margin-bottom: 15px; font-weight: bold; color: #5C4033;">
+                    <span>Ընդհանուր՝</span>
+                    <span id="cart-total-price">0 ֏</span>
+                </div>
+
+                <button id="checkout-btn" class="btn" style="width: 100%; text-align: center;">Պատվիրել</button>
+                <button id="back-step-btn"
+                    style="background: none; border: none; color: #8C7A6B; margin-top: 10px; width: 100%; cursor: pointer; text-decoration: underline;">Հետ
+                    գնալ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
